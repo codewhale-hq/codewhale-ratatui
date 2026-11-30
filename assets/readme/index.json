@@ -222,6 +222,7 @@
     "pending-native-mixed",
     "pending-native-queued",
     "primitives",
+    "craft",
     "transcript-mounted",
     "transcript-mounted-focus",
     "transcript-prose",
@@ -734,7 +735,8 @@
       "entries": [
         "fleet",
         "session-group-header",
-        "primitives"
+        "primitives",
+        "craft"
       ]
     },
     {
@@ -1466,7 +1468,8 @@
       "entries": [
         "fleet",
         "session-group-header",
-        "primitives"
+        "primitives",
+        "craft"
       ]
     },
     {

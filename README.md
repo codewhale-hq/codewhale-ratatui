@@ -531,7 +531,7 @@ Rich prose, code, attached context and the next instruction.
 
 <a id="conversation-and-agents"></a>
 <details>
-<summary>Conversation and agents · 23 examples</summary>
+<summary>Conversation and agents · 24 examples</summary>
 
 Inline messages and optional tool, agent and fleet cards.
 
@@ -539,7 +539,7 @@ Inline messages and optional tool, agent and fleet cards.
 
 ![Data bars, Data bars growing, Data trend, Data trend drawing, Data from agent, Message, Composer, Tool card, Agent card — dark truecolor](<assets/readme/components.dark-truecolor-2.svg>)
 
-![Fleet, Session group header, Primitives — dark truecolor](<assets/readme/components.dark-truecolor-3.svg>)
+![Fleet, Session group header, Primitives, Craft — dark truecolor](<assets/readme/components.dark-truecolor-3.svg>)
 
 <details>
 <summary>Light appearance</summary>
@@ -548,7 +548,7 @@ Inline messages and optional tool, agent and fleet cards.
 
 ![Data bars, Data bars growing, Data trend, Data trend drawing, Data from agent, Message, Composer, Tool card, Agent card — light truecolor](<assets/readme/components.light-truecolor-2.svg>)
 
-![Fleet, Session group header, Primitives — light truecolor](<assets/readme/components.light-truecolor-3.svg>)
+![Fleet, Session group header, Primitives, Craft — light truecolor](<assets/readme/components.light-truecolor-3.svg>)
 
 </details>
 
